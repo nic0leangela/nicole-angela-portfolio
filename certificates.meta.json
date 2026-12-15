@@ -1,0 +1,21 @@
+{
+  "_help": "Optional titles, subtitles and dates for certificates, keyed by file name. Files not listed here still appear: the title comes from the file name, and the date from the file name (e.g. 2026-10-06_mixmatch.jpg) or, if none, the date the file was added. After editing, run: node build-certificates.js",
+  "c_mix.jpg":       { "title": "Public Relations Team, Volunteer", "sub": "MixMatch Market Vol. 1", "date": "2026-10-06" },
+  "c_pulse.jpg":     { "title": "Online Volunteer", "sub": "Pulse Patrol, Bulan Bakti 2026 · BEM IKM FKUI" },
+  "c_sehat.jpg":     { "title": "Online Volunteer, SEHAT campaign", "sub": "AMSA Youth Project UGM" },
+  "c_mhcv.jpg":      { "title": "Mental Health Campaign Volunteer", "sub": "Dirimu × Menty Space · Oct 6–11, 2026", "date": "2026-10-11" },
+  "c_lal.jpg":       { "title": "Across Piling Peaks", "sub": "LookAtLove · Certificate of participation" },
+  "c_dilema.jpg":    { "title": "Dilema Ruang Aman", "sub": "Srikandi Berkarya", "date": "2026-09-06" },
+  "c_revou.jpg":     { "title": "Intro to Digital Marketing", "sub": "RevoU · Aug 2026", "date": "2026-08-01" },
+  "c_msmc.jpg":      { "title": "Creating Marketing Campaign", "sub": "MySkill", "date": "2026-08-20" },
+  "c_msseo.jpg":     { "title": "SEO & Content Writing", "sub": "MySkill", "date": "2026-09-07" },
+  "c_sgbsmm.jpg":    { "title": "Remote Social Media Manager", "sub": "SGB VA Community · Aug 12–13, 2026", "date": "2026-08-13" },
+  "c_harisenin.jpg": { "title": "Content Creator Starter Pack", "sub": "Harisenin.com × Teens Club" },
+  "c_improve.jpg":   { "title": "The Power of Voice", "sub": "ImproveHub", "date": "2026-08-16" },
+  "c_write.jpg":     { "title": "Write to Earn: Article Writing", "sub": "Girls Beyond", "date": "2026-08-14" },
+  "c_uiwib.jpg":     { "title": "Build Your Portfolio", "sub": "UI Women in Business · Workshop" },
+  "c_tdc.jpg":       { "title": "Brand Yourself, Lead the Future", "sub": "TDC Summit Fest", "date": "2026-09-05" },
+  "c_aitrain.jpg":   { "title": "AI Training (15 JP)", "sub": "Generation Girl · Aug 23–27, 2026", "date": "2026-08-27" },
+  "c_canva.jpg":     { "title": "Masterclass Canva AI", "sub": "SGB VA Community · Aug 19–20, 2026", "date": "2026-08-20" },
+  "c_speak.jpg":     { "title": "Public Speaking: Master Your Voice", "sub": "Motiva Center", "date": "2026-10-02" }
+}
